@@ -38,7 +38,9 @@
 
 
 
- { box-sizing: border-box*; }
+* {
+  box-sizing: border-box;
+}
 
 
 
@@ -681,15 +683,7 @@ h2 {
 .demo-card a:hover { text-decoration: underline; }
 
 /* 01. :has() + атрибутный селектор: карточка со ссылкой target="_blank" */
-.demo-card:has(a[target="_blank"]) {
 
-  border-color: #6fa581;
-
-  background: #edf7ef;
-
-  box-shadow: inset 4px 0 #398253;
-
-}
 
 
 
@@ -724,7 +718,7 @@ h2 {
 .setting small { color: #748178; font-size: 13px; }
 
 /* 02. :has() + :checked: строка с отмеченным переключателем */
-.setting:has(input:checked) { border-color: #6fa581; background: #edf7ef; }
+
 
 input { accent-color: var(--green); }
 
@@ -825,15 +819,7 @@ input { accent-color: var(--green); }
 }
 
 /* 03. :has() + :focus: форма, внутри которой поле в фокусе */
-.search-form:has(input:focus) {
 
-  border-color: #6fa581;
-
-  box-shadow: 0 0 0 3px rgba(66, 137, 89, .1);
-
-  background: #f5fbf6;
-
-}
 
 
 
@@ -850,16 +836,10 @@ input { accent-color: var(--green); }
 }
 
 /* 04. :has() + :valid: карточка с валидным полем */
-.field-card:has(input:valid) { border-color: #6fa581; background: #edf7ef; }
+
 
 /* 05. :has() + :invalid: карточка с невалидным полем */
-.field-card:has(input:invalid) { border-color: #d99a69; background: #fff5ec; }
 
-.field-card:has(input:invalid) input { border-color: #d99a69; }
-
-.field-card:has(input:valid) small { color: #36734c; }
-
-.field-card:has(input:invalid) small { color: #a85f2d; }
 
 
 
@@ -934,7 +914,7 @@ input { accent-color: var(--green); }
 .media strong { font-size: 14px; }
 
 /* 06. Несколько условий внутри :has() через запятую — логика ИЛИ */
-.media:has(img, video) { border-color: #75a987; background: #f1f8f2; }
+
 
 
 
@@ -978,8 +958,8 @@ input { accent-color: var(--green); }
 
 }
 
-/* 07. Два :has() подряд — оба условия должны выполняться, логика И */
-.product:has(.stock):has(button) { border-color: #75a987; background: #f0f8f1; }
+/*7 Задание */
+
 
 
 
@@ -1003,8 +983,8 @@ input { accent-color: var(--green); }
 
 .consent .hint { margin: 9px 0 0 28px; color: #748178; font-size: 13px; }
 
-/* 08. :has() + обычный потомок: .hint внутри блока с отмеченным checkbox */
-.consent:has(input:checked) .hint { color: #287047; font-weight: 600; }
+/* 08. Задание */
+
 
 
 
@@ -1014,8 +994,8 @@ input { accent-color: var(--green); }
 
 .sold-out { width: fit-content; color: #a85f2d; font-size: 12px; font-weight: 700; }
 
-/* 09. :has() + :not(:has()): изображение есть, .sold-out отсутствует */
-.item:has(img):not(:has(.sold-out)) { border-color: #75a987; background: #f0f8f1; }
+/* 09. Задание*/
+
 
 
 
@@ -1025,8 +1005,8 @@ input { accent-color: var(--green); }
 
 .article small { color: #748178; font-size: 13px; }
 
-/* 10. :not(:has()) + :has(): описание отсутствует, заголовок присутствует */
-.article:not(:has(.description)):has(h4) { border-color: #75a987; background: #f0f8f1; }
+/* 10. Задание */
+
 
 
 
@@ -1048,8 +1028,8 @@ input { accent-color: var(--green); }
 
 .todo-item.done { color: #33724a; background: #eaf4ec; }
 
-/* 11. :has() с вложенным :not(): есть незавершённый пункт */
-.todo:has(.todo-item:not(.done)) { border-color: #75a987; background: #f0f8f1; }
+/* 11. Задание*/
+
 
 
 
@@ -1059,8 +1039,8 @@ input { accent-color: var(--green); }
 
 .panel p, .panel small { margin: 0; color: #748178; font-size: 14px; }
 
-/* 12. :has() + :is(): внутри есть заголовок h2, h3 или h4 */
-.panel:has(:is(h2, h3, h4)) { border-color: #75a987; background: #f0f8f1; }
+/* 12. Задание*/
+
 
 
 
@@ -1086,16 +1066,8 @@ input { accent-color: var(--green); }
 
 }
 
-/* 13. :has() + :is() и соседний комбинатор +: следующий абзац после карточки */
-.story:has(:is(h3, h4, h5)) + p {
+/* 13. Задание */
 
-  border-color: #75a987;
-
-  color: #245c3b;
-
-  background: #edf7ef;
-
-}
 
 
 
@@ -1135,17 +1107,8 @@ input { accent-color: var(--green); }
 
 }
 
-/* 14. :has() + :first-of-type: метка priority находится в первом li */
-.list:has(li:first-of-type .priority),
+/* 14. Задание и 15 задание */
 
-/* 15. :has() + :last-of-type: метка deadline находится в последнем li */
-.list:has(li:last-of-type .deadline) {
-
-  border-color: #75a987;
-
-  background: #f0f8f1;
-
-}
 
 
 

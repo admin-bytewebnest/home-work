@@ -1,0 +1,103 @@
+/* Выполнение задания №1 */
+.demo-card:has() {
+  border-color: #6fa581;
+  background: #edf7ef;
+  box-shadow: inset 4px 0 #398253;
+}
+
+/* Выполнение задания №2 */
+.setting:has() { 
+    border-color: #6fa581;
+    background: #edf7ef;
+ }
+
+/* Выполнение задания №3 */
+
+.search-form:has() {
+  border-color: #6fa581;
+  box-shadow: 0 0 0 3px rgba(66, 137, 89, .1);
+  background: #f5fbf6;
+}
+
+/* Выполнение задания №4 */
+.field-card:has() { 
+    border-color: #6fa581;
+     background: #edf7ef;
+    }
+
+/* Выполнение задания №5 */
+.field-card:has() { 
+    border-color: #d99a69; 
+    background: #fff5ec; 
+}
+
+.field-card:has() input {
+     border-color: #d99a69;
+     }
+
+.field-card:has() small {
+     color: #36734c; 
+    }
+
+.field-card:has() small{
+    color: #a85f2d;
+ }
+
+/* Выполнение задания №6 */
+.media:has() { 
+    border-color: #75a987; 
+    background: #f1f8f2; 
+}
+
+/* Выполнение задания №7 */
+
+.product:has() { 
+    border-color: #75a987; 
+    background: #f0f8f1; 
+}
+
+/* Выполнение задания №8 */
+.consent:has() .hint { 
+    color: #287047; 
+    font-weight: 600; 
+}
+
+/* Выполнение задания №9 */
+.item:has()(:has()) { 
+    border-color: #75a987; 
+    background: #f0f8f1; 
+}
+
+
+/* Выполнение задания №10 */
+.article:not(:has()):has() { 
+    border-color: #75a987; 
+    background: #f0f8f1; 
+}
+
+/* Выполнение задания №11 */
+.todo:has() { 
+    border-color: #75a987; 
+    background: #f0f8f1; 
+}
+
+/* Выполнение задания №12 */
+.panel:has() { 
+    border-color: #75a987; 
+    background: #f0f8f1; 
+}
+
+/* Выполнение задания №13 */
+.story:has()  {
+  border-color: #75a987;
+  color: #245c3b;
+  background: #edf7ef;
+
+}
+
+/* Выполнение задания №14 и №15 */
+.list:has(),
+.list:has() {
+  border-color: #75a987;
+  background: #f0f8f1;
+}
